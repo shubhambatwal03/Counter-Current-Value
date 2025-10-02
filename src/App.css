@@ -1,0 +1,17 @@
+.control-row {
+  margin: 10px 0;
+}
+
+.number-input {
+  max-width: 200px;
+}
+
+.card{
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+}
+
+button{
+  height: fit-content;
+}
